@@ -21,5 +21,12 @@
 
 
 ## 4.4 Concept Design
-**Design one **
+**Design one**
 <img width="1080" height="1080" alt="Untitled Project (1)" src="https://github.com/user-attachments/assets/9beadefd-b5f0-48fc-9693-6e0dfcaf432e" />
+
+**Design two**
+<img width="1080" height="1080" alt="Untitled Project (2)" src="https://github.com/user-attachments/assets/126707b6-34d3-446a-92d7-b1a0a468cb17" />
+
+**Design three**
+<img width="1080" height="1080" alt="Untitled Project (3)" src="https://github.com/user-attachments/assets/29ef1713-e806-4e7f-aa7a-85c346ca70ce" />
+
