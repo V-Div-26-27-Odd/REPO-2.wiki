@@ -16,8 +16,7 @@
 
 
 ## 4.3 Morphological chart
-<img width="1500" height="1000" alt="Untitled Project" src="https://github.com/user-attachments/assets/6e21fcd5-20d6-4861-b257-a26d114cf984" />
-
+<img width="1200" height="1400" alt="Untitled Project (4)" src="https://github.com/user-attachments/assets/12990c3b-2f38-4396-9e56-e4f724e005c6" />
 
 
 ## 4.4 Concept Design
