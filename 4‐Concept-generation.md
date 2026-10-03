@@ -22,13 +22,15 @@
 ## 4.4 Concept Design
 **Design 1:**
 
-<img width="800" height="800" alt="design 1" src="https://github.com/user-attachments/assets/a1ecfebd-8d0d-4279-be62-f00542ce5e58" />
+<img width="500" height="500" alt="design 1" src="https://github.com/user-attachments/assets/a1ecfebd-8d0d-4279-be62-f00542ce5e58" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 2:**
 
-<img width="800" height="800" alt="design 2" src="https://github.com/user-attachments/assets/ea3b9903-0ebf-484a-aba4-c8b4d5418571" />
+<img width="500" height="500" alt="design 2" src="https://github.com/user-attachments/assets/ea3b9903-0ebf-484a-aba4-c8b4d5418571" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 3:**
 
