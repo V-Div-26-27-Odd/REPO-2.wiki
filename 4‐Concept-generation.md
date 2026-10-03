@@ -10,3 +10,9 @@
 ## 4.2 FUNCTION TREE
 
 <img width="1200" height="1000" alt="function tree" src="https://github.com/user-attachments/assets/aff6a2cb-4a72-496a-88e4-331141bec119" />
+
+
+
+
+
+## 4.3 Morphological chart
