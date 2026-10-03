@@ -16,4 +16,4 @@
 
 
 ## 4.3 Morphological chart
-<img width="1200" height="1000" alt="Untitled Project" src="https://github.com/user-attachments/assets/6e21fcd5-20d6-4861-b257-a26d114cf984" />
+<img width="1500" height="1000" alt="Untitled Project" src="https://github.com/user-attachments/assets/6e21fcd5-20d6-4861-b257-a26d114cf984" />
