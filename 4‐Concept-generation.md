@@ -16,9 +16,4 @@
 
 
 ## 4.3 Morphological chart
-| Function / Sub function | Mean 1 | Mean 2 | Mean 3 | Mean 4
-| :--- | :--- | :--- | :--- | :--- | 
-| Feeding / Input | Conveyor belt | Hopper | Manual feed |
-| Sensing / Detection | IR Sensor | Color sensor | Camera / OpenCV |
-| Sorting Mechanism | Servo arm | Air jet / Pneumatic | Trapdoor |
-| Collection | Bin A / Bin B | Compartments | Chute |
+<img width="1200" height="1000" alt="Untitled Project" src="https://github.com/user-attachments/assets/6e21fcd5-20d6-4861-b257-a26d114cf984" />
