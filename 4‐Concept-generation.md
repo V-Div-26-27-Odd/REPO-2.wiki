@@ -16,3 +16,9 @@
 
 
 ## 4.3 Morphological chart
+| Function / Sub-system | Concept 1 | Concept 2 | Concept 3 |
+| :--- | :--- | :--- | :--- |
+| Feeding / Input | Conveyor belt | Hopper | Manual feed |
+| Sensing / Detection | IR Sensor | Color sensor | Camera / OpenCV |
+| Sorting Mechanism | Servo arm | Air jet / Pneumatic | Trapdoor |
+| Collection | Bin A / Bin B | Compartments | Chute |
