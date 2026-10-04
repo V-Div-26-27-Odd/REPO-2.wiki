@@ -22,31 +22,36 @@
 ## 4.4 Concept Design
 **Design 1:**
 
-<img width="500" height="500" alt="design 1" src="https://github.com/user-attachments/assets/a1ecfebd-8d0d-4279-be62-f00542ce5e58" />
+<img width="500" height="500" alt="design 1" src="https://github.com/user-attachments/assets/105ca658-940d-4f7f-85b1-e5eb77f593e2" />
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 2:**
 
-<img width="500" height="500" alt="design 2" src="https://github.com/user-attachments/assets/ea3b9903-0ebf-484a-aba4-c8b4d5418571" />
+<img width="500" height="500" alt="design 2" src="https://github.com/user-attachments/assets/10ab1c74-3447-4c05-a8d1-03a9e863cf74" />
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 3:**
 
-<img width="500" height="500" alt="design 3" src="https://github.com/user-attachments/assets/ed41a8b1-8a8e-4a4d-a220-54f359d2410e" />
+<img width="500" height="500" alt="design 3" src="https://github.com/user-attachments/assets/6cd46114-c07a-47b8-b271-1e4fa5eeb5f6" />
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 4:**
 
-<img width="500" height="500" alt="design 4" src="https://github.com/user-attachments/assets/ef057410-efe0-4c64-bb4a-c557560fb92e" />
+<img width="500" height="500" alt="design 4" src="https://github.com/user-attachments/assets/6ffd98a4-aba8-4a3b-b75f-a72709730643" />
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 5:**
 
-<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/aeb0b841-050c-4298-9ce6-8f70c1413dcc" />
+<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/c81233e5-4942-4fe3-aefe-3ddb7e83c1a8" />
+
 
 
 
