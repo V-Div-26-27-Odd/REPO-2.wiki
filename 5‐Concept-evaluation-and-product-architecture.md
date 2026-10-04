@@ -52,3 +52,47 @@
 
 ---
 
+
+## 5.2 SELECTED DESIGN
+<img width="8160" height="6144" alt="IMG_20261004_214944 jpg" src="https://github.com/user-attachments/assets/50e0f959-2802-41bf-876c-26cbfe70ed0f" />
+
+
+## 5.3 PRODUCT ARCHITECTURE
+
+## 5.4 FUNCTION CLUSTERING
+<img width="1207" height="735" alt="Screenshot 2026-10-05 002733" src="https://github.com/user-attachments/assets/a7f825e1-9647-4189-bcd0-bdad3e3bf62e" />
+
+
+## Subsystem List
+
+| SL. No. | Subsystem |
+| :---: | :--- |
+| 1 | Handling unit |
+| 2 | Sensing and computing unit |
+| 3 | Sorting unit |
+
+---
+
+## 5.5 INTERACTION BETWEEN SUBSYSTEMS
+
+### Subsystem 1: Handling Unit
+| Interaction Type | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
+| :--- | :---: | :---: | :--- |
+| **Spatial** | yes | - | Components moves to sensing unit |
+| **Data** | - | - | |
+| **Material** | yes | - | Metals/semiconductor interacts with sensors |
+
+### Subsystem 2: Sensing and Computing Unit
+| Interaction Type | Subsystem 1 (Handling) | Subsystem 3 (Sorting) | Interaction Details |
+| :--- | :---: | :---: | :--- |
+| **Spatial** | - | - | |
+| **Data** | yes | yes | Sensing unit sends signal to control handling |
+| **Material** | - | yes | Sensing unit sends component category to sorting |
+
+### Subsystem 3: Sorting Unit
+| Interaction Type | Subsystem 1 (Handling) | Subsystem 2 (Sensing & Computing) | Interaction Details |
+| :--- | :---: | :---: | :--- |
+| **Spatial** | - | - | No direct contact between sorting and handling units |
+| **Data** | - | - | No direct reverse interaction is required |
+| **Material** | - | - | |
+
