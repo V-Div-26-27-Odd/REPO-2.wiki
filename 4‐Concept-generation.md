@@ -34,3 +34,21 @@
 
 **Design 3:**
 
+<img width="500" height="500" alt="design 3" src="https://github.com/user-attachments/assets/ed41a8b1-8a8e-4a4d-a220-54f359d2410e" />
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Design 4:**
+
+<img width="500" height="500" alt="design 4" src="https://github.com/user-attachments/assets/ef057410-efe0-4c64-bb4a-c557560fb92e" />
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Design 5:**
+
+<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/aeb0b841-050c-4298-9ce6-8f70c1413dcc" />
+
+
+
+
+
