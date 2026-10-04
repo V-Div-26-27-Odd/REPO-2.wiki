@@ -54,7 +54,7 @@
 
 
 ## 5.2 SELECTED DESIGN
-<img width="1200" height="1500" alt="IMG_20261004_214944 jpg" src="https://github.com/user-attachments/assets/50e0f959-2802-41bf-876c-26cbfe70ed0f" />
+<img width="500" height="500" alt="design 3" src="https://github.com/user-attachments/assets/398ddc57-9092-4e89-b239-6939f0a0a767" />
 
 
 ## 5.3 PRODUCT ARCHITECTURE
