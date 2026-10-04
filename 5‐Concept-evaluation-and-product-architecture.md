@@ -60,7 +60,7 @@
 ## 5.3 PRODUCT ARCHITECTURE
 
 ## 5.4 FUNCTION CLUSTERING
-<img width="1207" height="735" alt="Screenshot 2026-10-05 002733" src="https://github.com/user-attachments/assets/a7f825e1-9647-4189-bcd0-bdad3e3bf62e" />
+<img width="500" height="500" alt="Screenshot 2026-10-05 002733" src="https://github.com/user-attachments/assets/a7f825e1-9647-4189-bcd0-bdad3e3bf62e" />
 
 
 ## Subsystem List
