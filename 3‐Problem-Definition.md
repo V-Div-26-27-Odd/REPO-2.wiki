@@ -14,14 +14,12 @@ A recycling facility requires a compact automatic sorting machine capable of sep
 |05|Should the machine be user friendly?|Yes| Objective|
 |06|What components should machine sort?|Resistor/LED/Diodes/gates| Objective|
 |07|What is the size of the machine?|within 50cm*50cm*60cm|Constraint|
-|08|What must be the voltage range of components?|Less than 3.5V|Constraint|
-|09|What should the machine achieve?|Accurate sorting |Objective|
-|10|Does the machine count number of components?| yes| Function|
-|11|What is the range of resistor values?| 1ohm-1M ohm| Constraint|
-|12|How are the sorted components stored?| In respective categories| Function|
-|13|Does machine detect defective items?| yes and stores in different container| Function|
-|14|On what source does the machine work?| Power supply| Constraint|
-|15|Does machine receive components one at a time?| yes| Function|
+|08|What should the machine achieve?|Accurate sorting |Objective|
+|09|Does the machine count number of components?| yes| Function|
+|10|How are the sorted components stored?| In respective categories| Function|
+|11|Does machine detect defective items?| yes and stores in different container| Function|
+|12|On what source does the machine work?| Power supply| Constraint|
+|13|Does machine receive components one at a time?| yes| Function|
 
 
 ## 3.2 BASIC SURVEY AND REQUIREMENT
@@ -41,13 +39,12 @@ A recycling facility requires a compact automatic sorting machine capable of sep
 |01|It should be automatic|
 |02|It should be portable|
 |03|It should be user-friendly|
-|04|It should be light weight|
-|05|It should achieve accurate sorting|
-|06|It should include safety measures|
+|04|It should achieve accurate sorting|
+|05|It should include safety measures|
 
 **PROBLEM DEFINITION VERSION 1.1**
 
-Manually testing and sorting electronic components is slow and inconsistent. Design a sorting machine which is automatic, light weight, user friendly and portable to sort components easily. The machine should include safety measures to protect the user and the components. 
+Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
 
 ## 3.4 Identify constraints
 
@@ -55,27 +52,30 @@ Manually testing and sorting electronic components is slow and inconsistent. Des
 |-----|-----------|
 |1| Size of the machine should be around 50cm*50cm*60cm|
 |2| It should be built under Rs.8000|
-|3| Machine weight should be 2-5kg|
-|4| Voltage of components must be less than 3.5V|
-|5| Resistors value must be 1ohm-1M ohm|
+|3| Machine weight should be designed to handle maximum load of motor and conveyor||
+|4| Voltage and the range of components should be within safe limits|
+
 
 **PROBLEM DEFINITION VERSION 1.2**
 
-Manually testing and sorting electronic components is slow and inconsistent. Design a sorting machine which is automatic, light weight, user friendly and portable to sort components easily. The machine should include safety measures to protect the user and the components. The machine should be designed under specific budget of Rs.8000 to ensure affordability for users. The dimension should be under 50*50*60cm.The machine should weigh around 2-5kg. The voltage and resistors must be under 3.5V and 1ohm-1M ohm respectively to ensure safety.
+Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
+The machine should be designed within a limited budget, within a compact size and weight range.
 
 ## 3.5 Establish Functions
 
 |SL.NO|Functions|
 |-----|---------|
-|1|Ojects are moved using conveyor|
+|1|Moving objects with help of suitable means||
 |2|Process indication is done with help of LED/Buzzer/LCD|
 |3| Count number of components|
 |4|Measure values of components and sort accordingly|
-|5| Detect defective items|
+|5| Detect unidentified items|
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-Manually testing and sorting electronic components is slow and inconsistent. Design a sorting machine which is automatic, light weight, user friendly and portable to sort components easily. The machine should include safety measures to protect the user and the components. The machine should be designed under specific budget of Rs.8000 to ensure affordability for users. The dimension should be under 50*50*60cm.The machine should weigh around 2-5kg. The voltage and resistors must be under 3.5V and 1ohm-1M ohm respectively to ensure safety. It carries components via conveyors, measure its values and sort accordingly. The machine should indicate about the process, it should be able to display number of components. The machine should detect defective items to ensure accurate sorting.
+Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
+The machine should be designed within a limited budget, within a compact size and weight range. The machine should move objects using suitable means, indicate the process using suitable indicators, count the number of components, measure their value and detect unidentified items.
+ 
 
 
 
