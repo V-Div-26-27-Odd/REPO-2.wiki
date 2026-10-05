@@ -79,7 +79,7 @@ MECHANISMS
 
 ---
 
-## 5.5 INTERACTION BETWEEN SUBSYSTEMS
+## 5.4 INTERACTION BETWEEN SUBSYSTEMS
 
 ### Subsystem 1: Handling Unit
 | Interaction Type | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
