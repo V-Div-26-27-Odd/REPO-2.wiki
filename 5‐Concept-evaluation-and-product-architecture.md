@@ -70,6 +70,7 @@
 | 1 | Handling unit |
 | 2 | Sensing and computing unit |
 | 3 | Sorting unit |
+| 4 | Storage unit |
 
 ---
 
