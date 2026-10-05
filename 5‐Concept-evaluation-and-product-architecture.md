@@ -71,7 +71,7 @@
 
 ---
 
-## 5.5 INTERACTION BETWEEN SUBSYSTEMS
+##  INTERACTION BETWEEN SUBSYSTEMS
 
 ### Subsystem 1: Handling Unit
 | Interaction Type | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
