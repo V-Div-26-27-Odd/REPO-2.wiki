@@ -97,3 +97,10 @@
 | **Data** | - | - | No direct reverse interaction is required |
 | **Material** | - | - | |
 
+### Subsystem 4: Storage Unit
+| Interaction Type | Subsystem 1 (Handling) | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
+| :--- | :---: | :---: | :---: | :--- |
+| **Spatial** | - | - | yes | Positioned directly beneath or adjacent to sorting flaps/chutes |
+| **Data** | - | - | - | No direct reverse data signal required |
+| **Material** | - | - | yes | Receives and holds segregated components from the sorting unit |
+
