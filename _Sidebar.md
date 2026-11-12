@@ -11,6 +11,36 @@ BASE FRAME
 
 
 ***
+HOPPER
 
 
 
+***
+CONVEYER BELT
+
+
+
+***
+DC MOTOR
+
+
+
+***
+STEPPER MOTOR
+
+
+
+
+***
+
+ESP32 CAM 
+
+
+
+***
+ROTATING DISC
+
+
+
+
+***
