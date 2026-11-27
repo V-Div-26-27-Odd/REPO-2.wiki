@@ -9,17 +9,16 @@ A recycling facility requires a compact automatic sorting machine capable of sep
 |------------|------------|------------|------------|
 |01|Should the machine be automatic or manual?|Automatic| Objective|
 |02|Is the machine portable?|Portable| Objective|
-|03|How much would it cost?|It would cost around Rs8000|Constraint|
-|04|How would it alert the user?|With the help of buzzer/speaker/LED| Function|
+|03|How much would it cost?|It would cost around Rs7000|Constraint|
+|04|How would it alert the user?|With the help of LCD| Function|
 |05|Should the machine be user friendly?|Yes| Objective|
-|06|What components should machine sort?|Resistor/LED/Diodes/gates| Objective|
+|06|What components should machine sort?|Resistor/LED/gates| Objective|
 |07|What is the size of the machine?|within 50cm*50cm*60cm|Constraint|
 |08|What should the machine achieve?|Accurate sorting |Objective|
-|09|Does the machine count number of components?| yes| Function|
-|10|How are the sorted components stored?| In respective categories| Function|
-|11|Does machine detect defective items?| yes and stores in different container| Function|
-|12|On what source does the machine work?| Power supply| Constraint|
-|13|Does machine receive components one at a time?| yes| Function|
+|09|How are the sorted components stored?| In respective categories| Function|
+|10|Does machine detect unidentified items?| yes and stores in different container| Function|
+|11|On what source does the machine work?| Power supply| Constraint|
+|12|Does machine receive components one at a time?| yes| Function|
 
 
 ## 3.2 BASIC SURVEY AND REQUIREMENT
@@ -28,7 +27,7 @@ A recycling facility requires a compact automatic sorting machine capable of sep
 |01|Weight of Machine| 2-5kg, so it is portable|
 |02|Cost|It should be built under Rs8000|
 |03|Number of sorting cycles it can withstand| Around 2,000-5000 sorting cycles|
-|04|Size of the machine| 50cm*50cm*60cm|
+|04|Size of the machine| within 50cm*50cm*60cm|
 |05|Does the machine offer a user-friendly experience? | The overall operation of the machine is simple|
 
 
@@ -51,7 +50,7 @@ Design a sorting machine which is automatic, user friendly and portable. The mac
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
 |1| Size of the machine should be around 50cm*50cm*60cm|
-|2| It should be built under Rs.8000|
+|2| It should be built under Rs.7000|
 |3| Machine weight should be designed to handle maximum load of motor and conveyor||
 |4| Voltage and the range of components should be within safe limits|
 
@@ -59,22 +58,21 @@ Design a sorting machine which is automatic, user friendly and portable. The mac
 **PROBLEM DEFINITION VERSION 1.2**
 
 Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
-The machine should be designed within a limited budget, within a compact size and weight range.
+The machine should be designed using easily available materials within a limited budget of Rs.7000, within a compact size and weight range .
 
 ## 3.5 Establish Functions
 
 |SL.NO|Functions|
 |-----|---------|
 |1|Moving objects with help of suitable means||
-|2|Process indication is done with help of LED/Buzzer/LCD|
-|3| Count number of components|
-|4|Measure values of components and sort accordingly|
-|5| Detect unidentified items|
+|2|Process indication is done with help of LCD|
+|3|Detect type of component and sort accordingly|
+|4|Detect unidentified items|
 
 **PROBLEM DEFINITION VERSION 1.3**
 
 Design a sorting machine which is automatic, user friendly and portable. The machine should be designed such that it can achieve accurate sorting. 
-The machine should be designed within a limited budget, within a compact size and weight range. The machine should move objects using suitable means, indicate the process using suitable indicators, count the number of components, measure their value and detect unidentified items.
+The machine should be designed using easily available materials within a limited budget of Rs.7000, within a compact size and weight range. The machine should move objects using suitable means, indicate the process using suitable LCD, detect the type of components, detect unidentified items and sort accordingly.
  
 
 
