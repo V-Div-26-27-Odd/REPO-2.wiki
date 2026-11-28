@@ -52,14 +52,15 @@
 
 ## 5.2 SELECTED DESIGN
 
-<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/1b01a42c-29fc-47c3-8d86-28635e457a24" />
+<img width="800" height="500" alt="WhatsApp Image 2026-11-27 at 2 18 46 PM" src="https://github.com/user-attachments/assets/f55ca4b4-504f-463b-a229-d9027c162eb1" />
+
 
 MECHANISMS
 * Components are fed from hopper using DC geared motor
 * Sensor detects each component and sends signal
 * Camera identifies the component type
 * Rotating disc rotates and position the object at correct place using stepper motor
-* Components falls into respective bin using servo flap
+* Components falls into respective bin
 
 
 ## 5.3 PRODUCT ARCHITECTURE
