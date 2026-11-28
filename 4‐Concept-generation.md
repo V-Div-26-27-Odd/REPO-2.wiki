@@ -22,35 +22,37 @@
 ## 4.4 Concept Design
 **Design 1:**
 
-<img width="500" height="500" alt="design 1" src="https://github.com/user-attachments/assets/105ca658-940d-4f7f-85b1-e5eb77f593e2" />
+<img width="800" height="500" alt="design 1" src="https://github.com/user-attachments/assets/105ca658-940d-4f7f-85b1-e5eb77f593e2" />
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 2:**
 
-<img width="500" height="500" alt="design 2" src="https://github.com/user-attachments/assets/10ab1c74-3447-4c05-a8d1-03a9e863cf74" />
+<img width="800" height="500" alt="design 2" src="https://github.com/user-attachments/assets/10ab1c74-3447-4c05-a8d1-03a9e863cf74" />
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 3:**
 
-<img width="500" height="500" alt="design 3" src="https://github.com/user-attachments/assets/6cd46114-c07a-47b8-b271-1e4fa5eeb5f6" />
+<img width="800" height="500" alt="design 3" src="https://github.com/user-attachments/assets/6cd46114-c07a-47b8-b271-1e4fa5eeb5f6" />
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 4:**
 
-<img width="500" height="500" alt="design 4" src="https://github.com/user-attachments/assets/6ffd98a4-aba8-4a3b-b75f-a72709730643" />
+<img width="800" height="500" alt="design 4" src="https://github.com/user-attachments/assets/6ffd98a4-aba8-4a3b-b75f-a72709730643" />
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Design 5:**
 
-<img width="800" height="500" alt="design 5" src="https://github.com/user-attachments/assets/c81233e5-4942-4fe3-aefe-3ddb7e83c1a8" />
+<img width="800" height="500" alt="WhatsApp Image 2026-11-27 at 2 18 46 PM" src="https://github.com/user-attachments/assets/c0d13ff6-1ec6-4d7a-a1f2-0cdc3268273e" />
+
+
 
 
 
