@@ -73,10 +73,9 @@ MECHANISMS
 
 | SL.# No. | Subsystem |
 | :---: | :--- |
-| 1 | Handling unit |
-| 2 | Sensing and computing unit |
+| 1 | Handling unit|
+| 2 | Sensing unit |
 | 3 | Sorting unit |
-| 4 | Storage unit |
 
 ---
 
@@ -104,9 +103,5 @@ MECHANISMS
 | **Material** | - | - | |
 
 ### Subsystem 4: Storage Unit
-| Interaction Type | Subsystem 1 (Handling) | Subsystem 2 (Sensing & Computing) | Subsystem 3 (Sorting) | Interaction Details |
-| :--- | :---: | :---: | :---: | :--- |
-| **Spatial** | - | - | yes | Positioned directly beneath or adjacent to sorting flaps/chutes |
-| **Data** | - | - | - | No direct reverse data signal required |
-| **Material** | - | - | yes | Receives and holds segregated components from the sorting unit |
+
 
