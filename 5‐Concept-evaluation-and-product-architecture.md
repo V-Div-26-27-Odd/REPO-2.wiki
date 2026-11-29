@@ -66,7 +66,9 @@ MECHANISMS
 ## 5.3 PRODUCT ARCHITECTURE
 
 ## FUNCTION CLUSTERING
-<img width="500" height="500" alt="Screenshot 2026-10-05 002733" src="https://github.com/user-attachments/assets/a7f825e1-9647-4189-bcd0-bdad3e3bf62e" />
+
+<img width="800" height="500" alt="WhatsApp Image 2026-11-29 at 8 04 19 PM" src="https://github.com/user-attachments/assets/bad72d2b-5dc3-4526-bc5b-73d9b85427f8" />
+
 
 
 ## Subsystem List
@@ -102,6 +104,6 @@ MECHANISMS
 | **Data** | - | - | No direct reverse interaction is required |
 | **Material** | - | - | |
 
-### Subsystem 4: Storage Unit
+
 
 
