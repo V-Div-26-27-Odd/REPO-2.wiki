@@ -9,7 +9,8 @@
 
 ## 4.2 FUNCTION TREE
 
-<img width="1200" height="1000" alt="function tree" src="https://github.com/user-attachments/assets/aff6a2cb-4a72-496a-88e4-331141bec119" />
+<img width="1000" height="800" alt="Pastel Electronic Component Sorting Flowchart" src="https://github.com/user-attachments/assets/1f753b7f-6735-4508-995e-e96cba55d0e2" />
+
 
 
 
